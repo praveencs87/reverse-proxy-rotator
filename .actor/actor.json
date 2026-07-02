@@ -20,5 +20,18 @@
             "pricePerEvent": 0.001,
             "description": "Charged per successful bypassed proxy request"
         }
-    ]
+    ],
+    "isPublic": true,
+    "seoTitle": "Reverse Proxy Rotator (Anti-Bot Bypass) | Apify Actor",
+    "seoDescription": "Bypass Cloudflare and bot protections instantly. Submit any URL and get the raw HTML back through premium residential proxy rotation and TLS fingerprinting.",
+    "categories": [
+        "BUSINESS",
+        "DATA_EXTRACTION",
+        "LEAD_GENERATION"
+    ],
+    "defaultRunOptions": {
+        "build": "latest",
+        "timeoutSecs": 1800,
+        "memoryMbytes": 256
+    }
 }

@@ -75,9 +75,9 @@ try {
     // PPE Monetization: Charge for the successful request
     await Actor.charge({ eventName: 'proxy-request-success', count: 1 });
     
-    Actor.log.info('Data saved and PPE charged successfully.');
+    log.info('Data saved and PPE charged successfully.');
 } catch (error) {
-    Actor.log.error('Actor failed to fetch URL:', error);
+    log.error('Actor failed to fetch URL:', error);
     
     // Save error output so API callers know it failed
     await Actor.setValue('OUTPUT', { error: error.message, code: error.code }, { contentType: 'application/json' });
