@@ -1,0 +1,44 @@
+{
+    "title": "Reverse Proxy Rotator Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "Target URL",
+            "type": "string",
+            "description": "The URL you want to fetch.",
+            "editor": "textfield",
+            "prefill": "https://httpbin.org/headers"
+        },
+        "method": {
+            "title": "HTTP Method",
+            "type": "string",
+            "description": "GET, POST, PUT, DELETE, etc.",
+            "editor": "select",
+            "default": "GET",
+            "enum": ["GET", "POST", "PUT", "DELETE", "PATCH", "HEAD"]
+        },
+        "proxyGroup": {
+            "title": "Proxy Group",
+            "type": "string",
+            "description": "Select the Apify Proxy type to use.",
+            "editor": "select",
+            "default": "RESIDENTIAL",
+            "enum": ["RESIDENTIAL", "DATACENTER", "AUTO"]
+        },
+        "countryCode": {
+            "title": "Residential Proxy Country Code (Optional)",
+            "type": "string",
+            "description": "Two-letter country code (e.g. US, UK, DE) to route the residential proxy through a specific country.",
+            "editor": "textfield"
+        },
+        "headers": {
+            "title": "Custom Headers",
+            "type": "object",
+            "description": "Optional custom headers to pass to the request.",
+            "editor": "json",
+            "default": {}
+        }
+    },
+    "required": ["url"]
+}

@@ -1,0 +1,24 @@
+{
+    "actorSpecification": 1,
+    "name": "reverse-proxy-rotator",
+    "title": "Reverse Proxy Rotator (Anti-Bot Bypass)",
+    "description": "Bypass Cloudflare and bot protections instantly. Submit any URL and get the raw HTML back through premium residential proxy rotation and TLS fingerprinting.",
+    "version": "0.0",
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile",
+    "minMemoryMbytes": 128,
+    "maxMemoryMbytes": 512,
+    "pricingModel": "PAY_PER_EVENT",
+    "pricingEvents": [
+        {
+            "eventName": "apify-actor-start",
+            "pricePerEvent": 0.00005,
+            "description": "Charged once when Actor starts"
+        },
+        {
+            "eventName": "proxy-request-success",
+            "pricePerEvent": 0.001,
+            "description": "Charged per successful bypassed proxy request"
+        }
+    ]
+}
